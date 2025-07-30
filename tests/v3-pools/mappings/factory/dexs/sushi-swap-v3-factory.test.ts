@@ -96,7 +96,7 @@ describe("sushi-v3-factory", () => {
       "Protocol",
       ProtocolId.sushiSwapV3,
       "logo",
-      "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/app.sushi.com.png",
+      "https://assets-cdn.trustwallet.com/dapps/app.sushi.com.png",
     );
 
     assert.fieldEquals("Pool", event.params.pool.toHexString(), "protocol", ProtocolId.sushiSwapV3);

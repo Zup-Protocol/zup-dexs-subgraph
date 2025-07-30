@@ -22,7 +22,7 @@ export function handlePancakeSwapV4CLPoolInitialize(event: Initialize): void {
       ProtocolId.pancakeSwapV4CL,
       "PancakeSwap Infinity CL",
       "https://pancakeswap.finance/",
-      "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/pancakeswap.finance.png",
+      "https://assets-cdn.trustwallet.com/dapps/pancakeswap.finance.png",
       V4PositionManagerAddress.pancakeSwap,
       Permit2Address.pancakeSwap,
       null,

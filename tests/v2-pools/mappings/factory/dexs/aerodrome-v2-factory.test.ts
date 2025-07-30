@@ -67,7 +67,7 @@ describe("", () => {
       "Protocol",
       ProtocolId.aerodromeV2,
       "logo",
-      "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/aerodrome.finance.png",
+      "https://assets-cdn.trustwallet.com/dapps/aerodrome.finance.png",
     );
     assert.fieldEquals("Protocol", ProtocolId.aerodromeV2, "url", "https://aerodrome.finance");
     assert.fieldEquals(

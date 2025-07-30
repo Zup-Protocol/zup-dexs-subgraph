@@ -22,7 +22,7 @@ export function handleUniswapV4PoolInitialize(event: Initialize): void {
       ProtocolId.uniswapV4,
       "Uniswap V4",
       "https://uniswap.org",
-      "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/app.uniswap.org.png",
+      "https://assets-cdn.trustwallet.com/dapps/app.uniswap.org.png",
       V4PositionManagerAddress.uniswap,
       Permit2Address.uniswap,
       V4StateViewAddress.uniswap,

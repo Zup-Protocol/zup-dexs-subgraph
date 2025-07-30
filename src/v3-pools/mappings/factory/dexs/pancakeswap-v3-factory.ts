@@ -10,7 +10,7 @@ export function handlePancakeSwapV3PoolCreated(event: PoolCreatedEvent): void {
     ProtocolId.pancakeSwapV3,
     "PancakeSwap V3",
     "https://pancakeswap.finance",
-    "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/exchange.pancakeswap.finance.png",
+    "https://assets-cdn.trustwallet.com/dapps/exchange.pancakeswap.finance.png",
     V3PositionManagerAddress.pancakeSwap,
   );
 

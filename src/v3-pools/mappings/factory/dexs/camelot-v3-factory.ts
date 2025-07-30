@@ -10,7 +10,7 @@ export function handleCamelotV3PoolCreated(event: PoolCreatedEvent): void {
     ProtocolId.camelotV3,
     "Camelot V3",
     "https://camelot.exchange",
-    "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/camelot.exchange.png",
+    "https://assets-cdn.trustwallet.com/dapps/camelot.exchange.png",
     V3PositionManagerAddress.camelot,
   );
 

@@ -102,7 +102,7 @@ describe("aerodrome-v3-factory", () => {
       "Protocol",
       ProtocolId.aerodromeV3,
       "logo",
-      "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/aerodrome.finance.png",
+      "https://assets-cdn.trustwallet.com/dapps/aerodrome.finance.png",
     );
 
     assert.fieldEquals("Pool", event.params.pool.toHexString(), "protocol", ProtocolId.aerodromeV3);

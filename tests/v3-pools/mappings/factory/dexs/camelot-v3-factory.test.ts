@@ -83,7 +83,7 @@ describe("camelot-v3-factory", () => {
       "Protocol",
       ProtocolId.camelotV3,
       "logo",
-      "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/camelot.exchange.png",
+      "https://assets-cdn.trustwallet.com/dapps/camelot.exchange.png",
     );
 
     assert.fieldEquals("Pool", event.params.pool.toHexString(), "protocol", ProtocolId.camelotV3);

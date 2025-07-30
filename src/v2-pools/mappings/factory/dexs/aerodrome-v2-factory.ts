@@ -10,7 +10,7 @@ export function handleAerodromeV2PoolCreated(event: PoolCreatedEvent): void {
     ProtocolId.aerodromeV2,
     "Aerodrome V2",
     "https://aerodrome.finance",
-    "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/aerodrome.finance.png",
+    "https://assets-cdn.trustwallet.com/dapps/aerodrome.finance.png",
     V2PositionManagerAddress.aerodrome,
   );
 

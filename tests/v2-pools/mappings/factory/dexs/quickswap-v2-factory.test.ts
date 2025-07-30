@@ -84,7 +84,7 @@ describe("quickswap-v2-factory", () => {
       "Protocol",
       ProtocolId.quickSwapV2,
       "logo",
-      "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/quickswap.exchange.png",
+      "https://assets-cdn.trustwallet.com/dapps/quickswap.exchange.png",
     );
 
     assert.fieldEquals("Pool", event.params.pair.toHexString(), "protocol", ProtocolId.quickSwapV2);

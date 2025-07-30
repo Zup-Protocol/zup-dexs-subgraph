@@ -96,7 +96,7 @@ describe("pancakeswap-v3-factory", () => {
       "Protocol",
       ProtocolId.pancakeSwapV3,
       "logo",
-      "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/exchange.pancakeswap.finance.png",
+      "https://assets-cdn.trustwallet.com/dapps/exchange.pancakeswap.finance.png",
     );
 
     assert.fieldEquals("Pool", event.params.pool.toHexString(), "protocol", ProtocolId.pancakeSwapV3);

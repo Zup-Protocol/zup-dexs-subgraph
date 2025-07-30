@@ -82,7 +82,7 @@ describe("quickswap-v3-factory", () => {
       "Protocol",
       ProtocolId.quickSwapV3,
       "logo",
-      "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/quickswap.exchange.png",
+      "https://assets-cdn.trustwallet.com/dapps/quickswap.exchange.png",
     );
 
     assert.fieldEquals("Pool", event.params.pool.toHexString(), "protocol", ProtocolId.quickSwapV3);

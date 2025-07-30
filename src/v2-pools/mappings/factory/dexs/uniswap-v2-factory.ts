@@ -10,7 +10,7 @@ export function handleUniswapV2PoolCreated(event: PoolCreatedEvent): void {
     ProtocolId.uniswapV2,
     "Uniswap V2",
     "https://uniswap.org/",
-    "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/app.uniswap.org.png",
+    "https://assets-cdn.trustwallet.com/dapps/app.uniswap.org.png",
     V2PositionManagerAddress.uniswap,
   );
 

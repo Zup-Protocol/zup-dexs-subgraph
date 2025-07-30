@@ -78,7 +78,7 @@ describe("pancakeswap-v4-cl-pool-initialize", () => {
       "Protocol",
       ProtocolId.pancakeSwapV4CL,
       "logo",
-      "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/pancakeswap.finance.png",
+      "https://assets-cdn.trustwallet.com/dapps/pancakeswap.finance.png",
     );
     assert.fieldEquals(
       "Protocol",

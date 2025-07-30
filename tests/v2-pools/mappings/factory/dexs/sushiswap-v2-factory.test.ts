@@ -54,7 +54,7 @@ describe("SushiSwapV2Factory", () => {
       "Protocol",
       ProtocolId.sushiSwapV2,
       "logo",
-      "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/app.sushi.com.png",
+      "https://assets-cdn.trustwallet.com/dapps/app.sushi.com.png",
     );
     assert.fieldEquals("Protocol", ProtocolId.sushiSwapV2, "url", "https://sushi.com/");
     assert.fieldEquals(

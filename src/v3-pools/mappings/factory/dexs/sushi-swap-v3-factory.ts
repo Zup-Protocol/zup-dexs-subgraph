@@ -10,7 +10,7 @@ export function handleSushiSwapV3PoolCreated(event: PoolCreatedEvent): void {
     ProtocolId.sushiSwapV3,
     "SushiSwap V3",
     "https://sushi.com/",
-    "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/app.sushi.com.png",
+    "https://assets-cdn.trustwallet.com/dapps/app.sushi.com.png",
     V3PositionManagerAddress.sushiSwap,
   );
 

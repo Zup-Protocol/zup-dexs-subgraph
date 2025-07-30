@@ -99,7 +99,7 @@ describe("uniswap-v2-factory", () => {
       "Protocol",
       ProtocolId.uniswapV2,
       "logo",
-      "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/app.uniswap.org.png",
+      "https://assets-cdn.trustwallet.com/dapps/app.uniswap.org.png",
     );
 
     assert.fieldEquals("Pool", event.params.pair.toHexString(), "protocol", ProtocolId.uniswapV2);

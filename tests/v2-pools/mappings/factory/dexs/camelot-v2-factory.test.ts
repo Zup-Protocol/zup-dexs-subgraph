@@ -60,7 +60,7 @@ describe("CamelotV2Factory", () => {
       "Protocol",
       ProtocolId.camelotV2,
       "logo",
-      "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/camelot.exchange.png",
+      "https://assets-cdn.trustwallet.com/dapps/camelot.exchange.png",
     );
     assert.fieldEquals("Protocol", ProtocolId.camelotV2, "url", "https://camelot.exchange/");
     assert.fieldEquals(

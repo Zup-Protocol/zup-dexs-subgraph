@@ -75,7 +75,7 @@ describe("uniswap-v4-pool-initialize", () => {
       "Protocol",
       "uniswap-v4",
       "logo",
-      "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/app.uniswap.org.png",
+      "https://assets-cdn.trustwallet.com/dapps/app.uniswap.org.png",
     );
     assert.fieldEquals("Protocol", "uniswap-v4", "positionManager", V4PositionManagerAddress.uniswap.toLowerCase());
     assert.fieldEquals("Protocol", "uniswap-v4", "permit2", Permit2Address.uniswap.toLowerCase());

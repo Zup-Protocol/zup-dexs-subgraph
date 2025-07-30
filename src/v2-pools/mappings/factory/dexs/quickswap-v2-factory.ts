@@ -10,7 +10,7 @@ export function handleQuickSwapV2PoolCreated(event: PairCreatedEvent): void {
     ProtocolId.quickSwapV2,
     "QuickSwap V2",
     "https://quickswap.exchange/",
-    "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/quickswap.exchange.png",
+    "https://assets-cdn.trustwallet.com/dapps/quickswap.exchange.png",
     V2PositionManagerAddress.quickSwap,
   );
 

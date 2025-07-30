@@ -54,7 +54,7 @@ describe("PancakeSwapV2Factory", () => {
       "Protocol",
       ProtocolId.pancakeSwapV2,
       "logo",
-      "https://raw.githubusercontent.com/trustwallet/assets/refs/heads/master/dapps/exchange.pancakeswap.finance.png",
+      "https://assets-cdn.trustwallet.com/dapps/exchange.pancakeswap.finance.png",
     );
     assert.fieldEquals("Protocol", ProtocolId.pancakeSwapV2, "url", "https://pancakeswap.finance");
     assert.fieldEquals(
