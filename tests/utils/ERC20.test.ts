@@ -1,6 +1,6 @@
 import { Address, ethereum } from "@graphprotocol/graph-ts";
 import { assert, createMockedFunction, test } from "matchstick-as";
-import { ERC20 } from "../../src/utils/ERC20";
+import { ERC20 } from "../../src/common/ERC20";
 
 test("when calling `safe_decimals` and an error occur in the call, it should return 0", () => {
   const erc20 = ERC20.bind(Address.fromString("0x0000000000000000000000000000000000000000"));

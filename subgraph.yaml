@@ -454,8 +454,6 @@ dataSources:
       eventHandlers:
         - event: PairCreated(indexed address,indexed address,bool,address,uint256)
           handler: handleRamsesV2PoolCreated
-          calls:
-            RamsesV2Factory.pairFee: RamsesV2Factory[event.address].pairFee(event.params.pair)
   - kind: ethereum
     name: QuickSwapV2Factory
     network: mainnet

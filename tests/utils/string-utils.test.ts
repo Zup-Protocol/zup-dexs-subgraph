@@ -1,5 +1,5 @@
 import { assert, test } from "matchstick-as";
-import { areEqual } from "../../src/utils/string-utils";
+import { areEqual } from "../../src/common/string-utils";
 
 test("when two strings are equal `areEqual` should return true", () => {
   const a = "a";

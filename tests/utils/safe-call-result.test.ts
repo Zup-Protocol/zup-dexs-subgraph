@@ -1,6 +1,6 @@
 import { ethereum } from "@graphprotocol/graph-ts";
 import { test } from "matchstick-as";
-import { SafeCallResult } from "../../src/utils/safe-call-result";
+import { SafeCallResult } from "../../src/common/safe-call-result";
 
 test("When passsing a reverted call result to `fromNumber` it should return 0", () => {
   const revertedCallResult = new ethereum.CallResult<i32>();
