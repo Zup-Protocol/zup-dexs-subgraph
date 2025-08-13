@@ -18,8 +18,9 @@ export abstract class TickMath {
    */
   public static getSqrtRatioAtTick(tick: i32): BigInt {
     if (tick < TickMath.MIN_POOL_TICK || tick > TickMath.MAX_POOL_TICK) {
-      throw new Error("TICK");
+      throw new Error("Tick Exceeds Pool Bounds");
     }
+
     const absTick: i32 = tick < 0 ? -tick : tick;
 
     let ratio: BigInt =

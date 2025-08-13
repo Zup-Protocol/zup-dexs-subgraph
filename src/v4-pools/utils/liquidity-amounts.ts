@@ -2,7 +2,6 @@ import { BigInt } from "@graphprotocol/graph-ts";
 
 import { ZERO_BIG_INT } from "../../utils/constants";
 import { SqrtPriceMath } from "./sqrt-price-match";
-import { TickMath } from "./tick-math";
 
 export function getAmount0(
   tickLower: i32,
@@ -10,10 +9,9 @@ export function getAmount0(
   currTick: i32,
   liquidityDelta: BigInt,
   currSqrtPriceX96: BigInt,
+  sqrtRatioAX96: BigInt,
+  sqrtRatioBX96: BigInt,
 ): BigInt {
-  const sqrtRatioAX96 = TickMath.getSqrtRatioAtTick(tickLower);
-  const sqrtRatioBX96 = TickMath.getSqrtRatioAtTick(tickUpper);
-
   let amount0 = ZERO_BIG_INT;
   const roundUp = liquidityDelta.gt(ZERO_BIG_INT);
 
@@ -34,10 +32,9 @@ export function getAmount1(
   currTick: i32,
   amount: BigInt,
   currSqrtPriceX96: BigInt,
+  sqrtRatioAX96: BigInt,
+  sqrtRatioBX96: BigInt,
 ): BigInt {
-  const sqrtRatioAX96 = TickMath.getSqrtRatioAtTick(tickLower);
-  const sqrtRatioBX96 = TickMath.getSqrtRatioAtTick(tickUpper);
-
   let amount1 = ZERO_BIG_INT;
   const roundUp = amount.gt(ZERO_BIG_INT);
 
